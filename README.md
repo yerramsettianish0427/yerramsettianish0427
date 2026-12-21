@@ -1,25 +1,24 @@
-# Hi, I'm Anish
+# Hey, I'm Anish 👋
 
-I work on machine learning for time series, mostly the part where a model
-has to say how unsure it is. Lately that has meant electricity data from
-ERCOT, the Texas grid.
+I'm into data science and machine learning, especially time series. Most of
+what's here started as a question I wanted answered, using real data from the
+Texas power grid.
 
-**What I've built**
+A few things I've built:
 
-- [conformal-prediction-ercot](https://github.com/yerramsettianish0427/conformal-prediction-ercot):
-  conformal prediction and conformalized quantile regression, written from the
-  papers and tested on five years of hourly Texas demand. Coverage holds at 90%
-  when the data is shuffled, and falls to 45% in one month when time order
-  breaks the assumption behind it.
-  [Interactive dashboard](https://yerramsettianish0427.github.io/conformal-prediction-ercot/)
-- [ercot_dart_spread_project](https://github.com/yerramsettianish0427/ercot_dart_spread_project):
-  does a miss in the wind forecast move the gap between day-ahead and real-time
-  power prices? OLS with Newey-West errors, LightGBM, quantile regression,
-  GARCH and SHAP.
-- [task-agent-mcp](https://github.com/yerramsettianish0427/task-agent-mcp):
-  an MCP server that splits a coding task into steps, has Claude make the edits,
-  and commits only when the tests pass.
+- **[conformal-prediction-ercot](https://github.com/yerramsettianish0427/conformal-prediction-ercot)**:
+  I implemented conformal prediction from the original papers and tested it on
+  five years of Texas electricity demand. It works great on shuffled data and
+  breaks in interesting ways when you respect time order.
+  ([dashboard](https://yerramsettianish0427.github.io/conformal-prediction-ercot/))
+- **[ercot_dart_spread_project](https://github.com/yerramsettianish0427/ercot_dart_spread_project)**:
+  does a bad wind forecast move Texas power prices? Regression, LightGBM and
+  some time-series stats to find out.
+- **[task-agent-mcp](https://github.com/yerramsettianish0427/task-agent-mcp)**:
+  a small tool that lets Claude work through a coding task step by step, and
+  only keeps a change if the tests still pass.
 
-**Tools I use:** Python, NumPy, pandas, SciPy, scikit-learn, LightGBM, statsmodels, SHAP, pytest, the Claude API
+I mostly work in Python (pandas, scikit-learn, LightGBM, statsmodels).
 
-I'm looking for data science and ML roles.
+Looking for data science and ML roles. Feel free to reach out on
+[LinkedIn](https://www.linkedin.com/in/anish-r-yerramsetti-467756297/).
