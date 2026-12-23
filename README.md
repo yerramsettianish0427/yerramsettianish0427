@@ -15,7 +15,7 @@ A few things I've built:
   does a bad wind forecast move Texas power prices? Regression, LightGBM and
   some time-series stats to find out.
 - **[task-agent-mcp](https://github.com/yerramsettianish0427/task-agent-mcp)**:
-  a small tool that lets Claude work through a coding task step by step, and
+  a small tool that works through a coding task step by step, and
   only keeps a change if the tests still pass.
 
 I mostly work in Python (pandas, scikit-learn, LightGBM, statsmodels).
