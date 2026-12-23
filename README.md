@@ -18,7 +18,7 @@ A few things I've built:
   a small tool that works through a coding task step by step, and
   only keeps a change if the tests still pass.
 
-I mostly work in Python (pandas, scikit-learn, LightGBM, statsmodels).
+I study Data Engineering and Mathematics at Texas A&M, and mostly work in Python (pandas, scikit-learn, LightGBM, statsmodels).
 
 Looking for data science and ML roles. Feel free to reach out on
 [LinkedIn](https://www.linkedin.com/in/anish-r-yerramsetti-467756297/).
